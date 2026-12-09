@@ -1,20 +1,20 @@
 {
-  "name": "local_attention",
-  "package": "local-attention",
-  "version": "1.0.0",
-  "title": "مكتبة local_attention — مكتبة local_attention للغة APL للغة APL",
-  "description": "مكتبة local_attention للغة APL. كلمات عربية للغة APL تلف حزمة local_attention.",
-  "entry": "local_attention_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "local-attention"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "local_attention"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-local_attention"
+ "name": "local_attention",
+ "package": "local-attention",
+ "version": "1.0.0",
+ "title": "مكتبة local_attention للغة APL",
+ "description": "مكتبة local_attention للغة APL. كلمات عربية للغة APL تلف حزمة local_attention.",
+ "entry": "local_attention_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "local-attention"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "local_attention"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-local_attention"
 }
