@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة local_attention للغة APL
 
 مكتبة local_attention للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `local_attention`.
